@@ -1,5 +1,5 @@
 instances:
-  - url: privategpt.docs.buildwithfern.com
+  - url: "poc POC-VERIFIED.docs.buildwithfern.com"
     custom-domain: docs.privategpt.dev
 
 title: PrivateGPT | Docs
